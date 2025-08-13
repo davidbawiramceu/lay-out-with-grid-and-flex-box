@@ -1,0 +1,153 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f4f8;
+  color: #333333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ecf0f1;
+}
+
+main {
+  background-color: #ffffff;
+}
+
+aside {
+  background-color: #e0e6ed;
+}
+
+footer {
+  background-color: #34495e;
+  color: #ecf0f1;
+}
+
+.tech-card {
+  background-color: #cef0d1;
+}
+
+.tech-card img {
+  max-width: 100%;
+  height: auto;
+}
+
+.tech-item {
+  background-color: #aec1d6;
+}
+
+.tool-group {
+  background-color: #eea9a9dc;
+  border-radius: 5px;
+}
+
+.social-links a {
+  color: #ecf0f1;
+  text-decoration: none;
+}
+.container {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  grid-template-areas:
+    "header header"
+    "main aside"
+    "footer footer";
+  gap: 20px;
+  padding: 20px;
+}
+
+header { grid-area: header; padding: 16px 20px; }
+main   { grid-area: main;   padding: 16px 20px; background: #fff; }
+aside  { grid-area: aside;  padding: 16px 20px; }
+footer { grid-area: footer; padding: 12px 20px; }
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav ul {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+nav ul li a { padding: 6px 8px; }
+
+.core-web-technologies {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.tech-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 6px;
+}
+
+.additional-tech {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.tech-item {
+  padding: 12px 16px;
+  border-radius: 6px;
+}
+
+.dev-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.tool-group {
+  padding: 12px 16px;
+  border-radius: 5px;
+}
+
+aside p, aside ul { margin: 0 0 10px 0; }
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.social-links {
+  display: flex;
+  gap: 12px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "main"
+      "aside"
+      "footer";
+  }
+  .core-web-technologies { flex-direction: column; }
+  nav ul { flex-wrap: wrap; row-gap: 8px; }
+}
